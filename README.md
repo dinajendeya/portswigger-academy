@@ -10,7 +10,7 @@
 ![Status](https://img.shields.io/badge/status-actively%20learning-brightgreen)
 ![Studying](https://img.shields.io/badge/studying-Security%2B%20%7C%20CCNA-lightgrey)
 
-[Why This Repo](#-why-this-repository) · [Structure](#-repository-structure) · [SQLi Labs](./SQLi/README.md) · [Template](#-walkthrough-template) · [Progress](#-progress-tracker) · [Connect](#-connect-with-me)
+[Why This Repo](#-why-this-repository) · [Structure](#-repository-structure) · [SQLi Labs](./SQLi/README.md) · [Connect](#-connect-with-me)
 
 </div>
 
