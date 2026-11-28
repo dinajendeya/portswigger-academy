@@ -40,17 +40,6 @@ I'm not here to show off a finished skill set. I'm here to build one.
 - [ ] Write clear, honest, reproducible technical notes
 - [ ] Complete **60+ labs** across the core vulnerability categories
 
-## 🧰 Skills I'm Developing
-
-| Area | What I'm practising |
-|---|---|
-| 🌐 Web application security | SQL injection, authentication flaws, access control, CSRF, XSS, JWT, SSRF, file upload, business logic, race conditions |
-| 🕵️ Penetration testing mindset | Methodical testing, forming and checking hypotheses, patience when stuck |
-| 🔧 Tooling | Burp Suite, browser dev tools, cURL, Postman |
-| 🛡️ Secure coding | Reading vulnerable code, writing fixes, adding regression tests |
-| 🌍 Networking and fundamentals | HTTP in depth, TCP/IP, and CCNA topics that make web attacks easier to reason about |
-| 📝 Technical communication | Concise write-ups other people can follow |
-
 ## 📂 Repository Structure
 
 ```
@@ -75,7 +64,6 @@ portswigger-writeups/
 Each category folder has its own `README.md` with the big-picture lessons, and one file per lab.
 File names follow `NN-short-lab-name.md`.
 
-## 📊 Progress Tracker
 ### 📅 Study log
 
 | Week | Focus | Labs | Links |
